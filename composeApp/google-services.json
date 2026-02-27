@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "468650345461",
+    "project_id": "chatapp-a7169",
+    "storage_bucket": "chatapp-a7169.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468650345461:android:16ded59b47708211ecd6bc",
+        "android_client_info": {
+          "package_name": "com.incodes.shortie"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaN3khoM-FDRJ3XV5Yz-vMNj1yJ09CgzQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468650345461:android:1edaa538ca129a3eecd6bc",
+        "android_client_info": {
+          "package_name": "com.project.chatmodule"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaN3khoM-FDRJ3XV5Yz-vMNj1yJ09CgzQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468650345461:android:7c2c2f4906fb2b27ecd6bc",
+        "android_client_info": {
+          "package_name": "dev.ansh.withack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaN3khoM-FDRJ3XV5Yz-vMNj1yJ09CgzQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
